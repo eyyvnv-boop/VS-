@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VSnex 内核项目</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Helvetica Neue', Arial, sans-serif; }
+body { background:#0a0a0a; color:#fff; line-height:1.6; overflow-x:hidden; position:relative;}
+a { color:#fff; text-decoration:none; }
+.container { width:90%; max-width:900px; margin:0 auto; padding:20px; position:relative; z-index:2; }
+
+/* 粒子背景 */
+#particles { position:fixed; top:0; left:0; width:100%; height:100%; z-index:1; pointer-events:none; }
+
+/* 顶部图片 */
+.header-img { width:100%; border-radius:12px; margin-top:20px; opacity:0; transform:translateY(20px); transition:all 1s ease-out; }
+
+/* 内核标题 */
+.header { text-align:center; margin-top:20px; opacity:0; transform:translateY(20px); transition:all 1s ease-out;}
+.header h1 { font-size:2.5rem; margin-bottom:10px; background: linear-gradient(90deg, #00f, #0ff); -webkit-background-clip: text; color: transparent;}
+.header p { font-size:1rem; color:#ccc; }
+
+/* 联系方式 */
+.contact { display:flex; flex-wrap:wrap; justify-content:center; gap:15px; margin:30px 0; opacity:0; transform:translateY(20px); transition:all 1.2s ease-out;}
+.contact a, .contact span { background:#1e90ff; padding:12px 20px; border-radius:8px; text-align:center; flex:1 1 200px; transition:0.3s; cursor:pointer; }
+.contact a:hover { background:#0d6efd; transform:translateY(-3px); }
+
+/* 功能板块 */
+.features { display:grid; grid-template-columns: 1fr; gap:15px; margin-bottom:40px; opacity:0; transform:translateY(20px); transition:all 1.4s ease-out;}
+.feature { background:#1a1a1a; padding:20px; border-radius:12px; transition:0.5s; }
+.feature:hover { background:#222; transform:translateY(-5px); }
+.feature h3 { margin-bottom:10px; color:#1e90ff; }
+.feature p { color:#ccc; font-size:0.95rem; }
+
+/* 更新日志 */
+.log { margin-bottom:40px; opacity:0; transform:translateY(20px); transition:all 1.6s ease-out;}
+.log h2 { margin-bottom:15px; color:#1e90ff; }
+.log ul { list-style:none; }
+.log li { margin-bottom:10px; color:#ccc; }
+
+/* 按钮样式 */
+.button { display:block; width:100%; padding:15px; margin:10px 0; text-align:center; border-radius:10px; background:#1e90ff; color:#fff; font-weight:bold; transition:0.3s; cursor:pointer; }
+.button:hover { background:#0d6efd; transform:translateY(-3px); }
+
+/* 响应式 */
+@media (min-width:600px){ .features { grid-template-columns: repeat(2,1fr); } }
+@media (min-width:900px){ .features { grid-template-columns: repeat(3,1fr); } }
+</style>
+</head>
+<body>
+
+<!-- 粒子背景 -->
+<canvas id="particles"></canvas>
+
+<div class="container">
+
+  <!-- 顶部图片 -->
+  <img src="https://p.qlogo.cn/gh/1102879612/1102879612/0" alt="VSnex" class="header-img">
+
+  <!-- 内核标题 -->
+  <div class="header">
+    <h1>VSnex 内核</h1>
+    <p>VS内核旗下最新内部项目，独家内核级无模块陀螺仪自瞄算法</p>
+  </div>
+
+<!-- 联系方式 -->
+<div class="contact">
+  <a href="https://qm.qq.com/q/VC3ODgPhKk" target="_blank">点击加入官方QQ群</a>
+  <a href="https://t.me/VSJLB" target="_blank">点击TG 官方频道</a>
+  <a href="https://t.me/fu9966" target="_blank">点击官方售后</a>
+  <span style="color:#ff0; font-weight:bold;">微信公众号 VSnex（永久不掉线）</span>
+  <a href="https://1819675296.share.123865.com/123pan/C0kEjv-wS35h" target="_blank">官方下载网盘</a>
+</div>
+  <!-- 功能板块 -->
+  <div class="features">
+    <div class="feature">
+      <h3>独家自编译内核驱动</h3>
+      <p>支持4-6系芯片，杜绝二改rw33驱动，硬件级断点追踪支持天玑与骁龙。</p>
+    </div>
+    <div class="feature">
+      <h3>最新算法模型</h3>
+      <p>市面上优化最优项目，系统级底层，占用率最低，全程144帧流畅稳定不掉帧。</p>
+    </div>
+    <div class="feature">
+      <h3>安全防护</h3>
+      <p>最新内部过系统检测，防99%检测，系统十年直接包赔。</p>
+    </div>
+    <div class="feature">
+      <h3>性能优化</h3>
+      <p>全程无模块干扰，底层优化确保稳定和极致性能。</p>
+    </div>
+  </div>
+
+  <!-- 更新日志 -->
+  <div class="log">
+    <h2>更新日志</h2>
+    <ul>
+      <li>05-13 自瞄版、追踪版、追锁版算法优化</li>
+      <li>05-13 系统级底层驱动更新，提升稳定性</li>
+      <li>05-13 内核安全防护升级，防护率99%</li>
+    </ul>
+  </div>
+
+  <!-- 购买方案 -->
+  <div class="plans">
+    <div class="button" onclick="window.location.href='https://shop.368fk.cn/shop/VSJLB'">自瞄版 320/月</div>
+    <div class="button" onclick="window.location.href='https://shop.368fk.cn/shop/VSJLB'">追踪版 320/月</div>
+    <div class="button" onclick="window.location.href='https://shop.368fk.cn/shop/VSJLB'">追锁版 420/月</div>
+  </div>
+
+</div>
+
+<script>
+// 滚动触发动画
+const items = document.querySelectorAll('.header-img, .header, .contact, .features, .log');
+function checkScroll(){
+  const triggerBottom = window.innerHeight - 50;
+  items.forEach((item,index)=>{
+    const top = item.getBoundingClientRect().top;
+    if(top < triggerBottom){
+      setTimeout(()=>{item.style.opacity=1; item.style.transform='translateY(0)';}, index*150);
+    }
+  });
+}
+window.addEventListener('scroll', checkScroll);
+window.addEventListener('load', checkScroll);
+
+// 粒子背景效果
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const particles = [];
+const particleCount = 80;
+
+for(let i=0;i<particleCount;i++){
+  particles.push({
+    x: Math.random()*canvas.width,
+    y: Math.random()*canvas.height,
+    r: Math.random()*2+1,
+    dx: (Math.random()-0.5)*0.5,
+    dy: (Math.random()-0.5)*0.5
+  });
+}
+
+function animateParticles(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  particles.forEach(p=>{
+    p.x+=p.dx;
+    p.y+=p.dy;
+    if(p.x<0||p.x>canvas.width)p.dx*=-1;
+    if(p.y<0||p.y>canvas.height)p.dy*=-1;
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+    ctx.fillStyle='rgba(0,180,255,0.6)';
+    ctx.fill();
+  });
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+window.addEventListener('resize',()=>{
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+});
+</script>
+
+</body>
+</html>
